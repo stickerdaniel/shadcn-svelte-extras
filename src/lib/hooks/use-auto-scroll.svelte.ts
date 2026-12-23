@@ -39,7 +39,7 @@ export class UseAutoScroll {
 
 			untrack(() => {
 				this.lastScrollHeight = el.scrollHeight;
-				el.scrollTo(0, this.#scrollY ? this.#scrollY : el.scrollHeight);
+				el.scrollTo(0, this.#userHasScrolled ? this.#scrollY : el.scrollHeight);
 			});
 		});
 
